@@ -1,0 +1,103 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Genel"
+
+msgid "General:"
+msgstr "Genel:"
+
+msgid "Edit Applications…"
+msgstr "Uygulamaları Düzenle…"
+
+msgid "Favorites"
+msgstr "Sık Kullanılanlar"
+
+msgid "Applications"
+msgstr "Uygulamalar"
+
+msgid "Computer"
+msgstr "Bilgisayar"
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "Often Used"
+msgstr "Sık Kullanılan"
+
+msgid "Leave"
+msgstr "Ayrıl"
+
+msgid "Search…"
+msgstr "Ara…"
+
+msgid "Open user settings"
+msgstr "Kullanıcı ayarlarını aç"
+
+msgid "All Applications"
+msgstr "Tüm Uygulamalar"
+
+msgid "Applications updated."
+msgstr "Uygulamalar güncellendi."
+
+msgid "Icon:"
+msgstr "Simge:"
+
+msgid "Change icon"
+msgstr "Simgeyi değiştir"
+
+msgid "Choose…"
+msgstr "Seç…"
+
+msgid "Clear Icon"
+msgstr "Simgeyi Temizle"
+
+msgid "Switch tabs on hover"
+msgstr "Üzerine gelince sekme değiştir"
+
+msgid "Show applications by name"
+msgstr "Uygulamaları ada göre göster"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr ""
+"Aramayı yer imleri, dosyalar ve diğer sonuçları içerecek biçimde genişlet"
+
+msgid "Sort alphabetically"
+msgstr "Alfabetik sırala"
+
+msgid "Configure Search Plugins…"
+msgstr "Arama Eklentilerini Yapılandır…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Sekmeleri göstermek veya gizlemek için kutular arasında sürükleyin; görünür "
+"sekmeleri sürükleyerek yeniden sıralayın."
+
+msgid "Active Tabs"
+msgstr "Etkin Sekmeler"
+
+msgid "Inactive Tabs"
+msgstr "Etkin Olmayan Sekmeler"
+
+msgid "Remove from Favorites"
+msgstr "Sık Kullanılanlardan Kaldır"
+
+msgid "Add to Favorites"
+msgstr "Sık Kullanılanlara Ekle"
+
+msgid "On All Activities"
+msgstr "Tüm Etkinliklerde"
+
+msgid "On the Current Activity"
+msgstr "Yalnızca Geçerli Etkinlikte"
+
+msgid "Show in Favorites"
+msgstr "Sık Kullanılanlarda Göster"

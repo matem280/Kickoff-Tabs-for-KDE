@@ -1,0 +1,103 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Général"
+
+msgid "General:"
+msgstr "Général :"
+
+msgid "Edit Applications…"
+msgstr "Éditer les applications…"
+
+msgid "Favorites"
+msgstr "Préférés"
+
+msgid "Applications"
+msgstr "Applications"
+
+msgid "Computer"
+msgstr "Ordinateur"
+
+msgid "History"
+msgstr "Historique"
+
+msgid "Often Used"
+msgstr "Souvent utilisées"
+
+msgid "Leave"
+msgstr "Quitter"
+
+msgid "Search…"
+msgstr "Rechercher…"
+
+msgid "Open user settings"
+msgstr "Ouvrir la configuration utilisateur"
+
+msgid "All Applications"
+msgstr "Toutes les applications"
+
+msgid "Applications updated."
+msgstr "Applications mises à jour."
+
+msgid "Icon:"
+msgstr "Icône :"
+
+msgid "Change icon"
+msgstr "Modifier l'icône"
+
+msgid "Choose…"
+msgstr "Sélectionner…"
+
+msgid "Clear Icon"
+msgstr "Effacer l'icône"
+
+msgid "Switch tabs on hover"
+msgstr "Changer d'onglet au survol"
+
+msgid "Show applications by name"
+msgstr "Afficher les applications par nom"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr ""
+"Étendre la recherche aux signets, aux fichiers et à d'autres résultats"
+
+msgid "Sort alphabetically"
+msgstr "Trier par ordre alphabétique"
+
+msgid "Configure Search Plugins…"
+msgstr "Configurer les modules externes de recherche…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Faites glisser les onglets d'un cadre à l'autre pour les afficher ou les "
+"masquer, ou réorganisez les onglets visibles en les faisant glisser."
+
+msgid "Active Tabs"
+msgstr "Onglets actifs"
+
+msgid "Inactive Tabs"
+msgstr "Onglets inactifs"
+
+msgid "Remove from Favorites"
+msgstr "Supprimer des favoris"
+
+msgid "Add to Favorites"
+msgstr "Ajouter aux favoris"
+
+msgid "On All Activities"
+msgstr "Sur toutes les activités"
+
+msgid "On the Current Activity"
+msgstr "Sur l'activité courante"
+
+msgid "Show in Favorites"
+msgstr "Afficher dans les favoris"

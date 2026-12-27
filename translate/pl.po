@@ -1,0 +1,102 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Ogólne"
+
+msgid "General:"
+msgstr "Ogólne:"
+
+msgid "Edit Applications…"
+msgstr "Edytuj programy…"
+
+msgid "Favorites"
+msgstr "Ulubione"
+
+msgid "Applications"
+msgstr "Programy"
+
+msgid "Computer"
+msgstr "Komputer"
+
+msgid "History"
+msgstr "Historia"
+
+msgid "Often Used"
+msgstr "Często używane"
+
+msgid "Leave"
+msgstr "Zakończ"
+
+msgid "Search…"
+msgstr "Szukaj…"
+
+msgid "Open user settings"
+msgstr "Przejdź do ustawień użytkownika"
+
+msgid "All Applications"
+msgstr "Wszystkie programy"
+
+msgid "Applications updated."
+msgstr "Programy zostały uaktualnione."
+
+msgid "Icon:"
+msgstr "Ikona:"
+
+msgid "Change icon"
+msgstr "Zmień ikonę"
+
+msgid "Choose…"
+msgstr "Wybierz…"
+
+msgid "Clear Icon"
+msgstr "Wyczyść ikonę"
+
+msgid "Switch tabs on hover"
+msgstr "Przełączaj karty po najechaniu"
+
+msgid "Show applications by name"
+msgstr "Pokazuj programy po nazwie"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Rozszerz wyszukiwanie na zakładki, pliki i inne wyniki"
+
+msgid "Sort alphabetically"
+msgstr "Sortuj alfabetycznie"
+
+msgid "Configure Search Plugins…"
+msgstr "Ustawienia wtyczek wyszukiwarek…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Przeciągaj karty między polami, aby je pokazać lub ukryć, albo zmieniaj "
+"kolejność widocznych kart przeciąganiem."
+
+msgid "Active Tabs"
+msgstr "Aktywne karty"
+
+msgid "Inactive Tabs"
+msgstr "Nieaktywne karty"
+
+msgid "Remove from Favorites"
+msgstr "Usuń z ulubionych"
+
+msgid "Add to Favorites"
+msgstr "Dodaj do ulubionych"
+
+msgid "On All Activities"
+msgstr "Na wszystkich aktywnościach"
+
+msgid "On the Current Activity"
+msgstr "Na bieżącej aktywności"
+
+msgid "Show in Favorites"
+msgstr "Pokaż w ulubionych"

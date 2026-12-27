@@ -1,0 +1,51 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "HASSEL Design Studio (Plasma 6 port)"
+            },
+            {
+                "Email": "mgraesslin@kde.org",
+                "Name": "Martin Gräßlin"
+            },
+            {
+                "Email": "gregor@freenet.de",
+                "Name": "Gregor Taetzner"
+            },
+            {
+                "Email": "hein@kde.org",
+                "Name": "Eike Hein"
+            },
+            {
+                "Email": "mikel5764@gmail.com",
+                "Name": "Mikel Johnson"
+            },
+            {
+                "Name": "John Salatas",
+                "Email": "jsalatas@gmail.com"
+            },
+            {
+                "Name": "Sebastian Kügler",
+                "Email": "sebas@kde.org"
+            },
+            {
+                "Name": "Marco Martin",
+                "Email": "mart@kde.org"
+            }
+        ],
+        "Category": "Application Launchers",
+        "Description": "The classic tabbed Kickoff menu, based on the Plasma 5.20 code and ported to Plasma 6",
+        "Description[hu]": "A klasszikus, füles Kickoff menü a Plasma 5.20 kódja alapján, Plasma 6-ra átírva",
+        "EnabledByDefault": true,
+        "Icon": "start-here-kde",
+        "Id": "studio.hassel.kickofftabs",
+        "License": "GPL-2.0-or-later",
+        "Name": "Kickoff Tabs",
+        "Version": "1.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.launchermenu"
+    ]
+}

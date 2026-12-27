@@ -1,0 +1,102 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "General:"
+msgstr "Основные:"
+
+msgid "Edit Applications…"
+msgstr "Редактировать меню…"
+
+msgid "Favorites"
+msgstr "Избранное"
+
+msgid "Applications"
+msgstr "Приложения"
+
+msgid "Computer"
+msgstr "Компьютер"
+
+msgid "History"
+msgstr "Последние"
+
+msgid "Often Used"
+msgstr "Часто используемые"
+
+msgid "Leave"
+msgstr "Выход"
+
+msgid "Search…"
+msgstr "Поиск…"
+
+msgid "Open user settings"
+msgstr "Открыть настройки пользователя"
+
+msgid "All Applications"
+msgstr "Все приложения"
+
+msgid "Applications updated."
+msgstr "Список приложений обновлён."
+
+msgid "Icon:"
+msgstr "Значок:"
+
+msgid "Change icon"
+msgstr "Изменить значок"
+
+msgid "Choose…"
+msgstr "Выбрать…"
+
+msgid "Clear Icon"
+msgstr "Вернуть стандартный значок"
+
+msgid "Switch tabs on hover"
+msgstr "Переключать вкладки при наведении"
+
+msgid "Show applications by name"
+msgstr "Показывать приложения по названию"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Искать также в закладках, файлах и других источниках"
+
+msgid "Sort alphabetically"
+msgstr "Сортировать по алфавиту"
+
+msgid "Configure Search Plugins…"
+msgstr "Настроить модули поиска…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Перетаскивайте вкладки между полями, чтобы показать или скрыть их. Порядок "
+"видимых вкладок тоже меняется перетаскиванием."
+
+msgid "Active Tabs"
+msgstr "Активные вкладки"
+
+msgid "Inactive Tabs"
+msgstr "Неактивные вкладки"
+
+msgid "Remove from Favorites"
+msgstr "Убрать из избранного"
+
+msgid "Add to Favorites"
+msgstr "Добавить в избранное"
+
+msgid "On All Activities"
+msgstr "Во всех комнатах"
+
+msgid "On the Current Activity"
+msgstr "Только в текущей комнате"
+
+msgid "Show in Favorites"
+msgstr "Показывать в избранном"

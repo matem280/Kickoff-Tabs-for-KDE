@@ -1,0 +1,100 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "全般"
+
+msgid "General:"
+msgstr "全般:"
+
+msgid "Edit Applications…"
+msgstr "アプリケーションを編集…"
+
+msgid "Favorites"
+msgstr "お気に入り"
+
+msgid "Applications"
+msgstr "アプリケーション"
+
+msgid "Computer"
+msgstr "コンピュータ"
+
+msgid "History"
+msgstr "履歴"
+
+msgid "Often Used"
+msgstr "よく使うもの"
+
+msgid "Leave"
+msgstr "終了"
+
+msgid "Search…"
+msgstr "検索…"
+
+msgid "Open user settings"
+msgstr "ユーザ設定を開く"
+
+msgid "All Applications"
+msgstr "すべてのアプリケーション"
+
+msgid "Applications updated."
+msgstr "アプリケーションが更新されました。"
+
+msgid "Icon:"
+msgstr "アイコン:"
+
+msgid "Change icon"
+msgstr "アイコンを変更"
+
+msgid "Choose…"
+msgstr "選択…"
+
+msgid "Clear Icon"
+msgstr "アイコンをクリア"
+
+msgid "Switch tabs on hover"
+msgstr "マウスを重ねてタブを切り替える"
+
+msgid "Show applications by name"
+msgstr "アプリケーションを名前で表示"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "検索対象をブックマーク、ファイルなどにも広げる"
+
+msgid "Sort alphabetically"
+msgstr "アルファベット順に並べ替え"
+
+msgid "Configure Search Plugins…"
+msgstr "検索プラグインを設定…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr "タブを枠の間でドラッグすると表示/非表示を切り替えられます。表示中のタブはドラッグで並べ替えられます。"
+
+msgid "Active Tabs"
+msgstr "有効なタブ"
+
+msgid "Inactive Tabs"
+msgstr "無効なタブ"
+
+msgid "Remove from Favorites"
+msgstr "お気に入りから削除"
+
+msgid "Add to Favorites"
+msgstr "お気に入りに追加"
+
+msgid "On All Activities"
+msgstr "すべてのアクティビティ"
+
+msgid "On the Current Activity"
+msgstr "現在のアクティビティ"
+
+msgid "Show in Favorites"
+msgstr "お気に入りに表示"

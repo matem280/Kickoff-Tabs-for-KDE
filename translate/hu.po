@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "General"
+msgstr "Általános"
+
+msgid "General:"
+msgstr "Általános:"
+
+msgid "Edit Applications…"
+msgstr "Alkalmazások szerkesztése…"
+
+msgid "Favorites"
+msgstr "Kedvencek"
+
+msgid "Applications"
+msgstr "Alkalmazások"
+
+msgid "Computer"
+msgstr "Számítógép"
+
+msgid "History"
+msgstr "Előzmények"
+
+msgid "Often Used"
+msgstr "Gyakori"
+
+msgid "Leave"
+msgstr "Kilépés"
+
+msgid "Search…"
+msgstr "Keresés…"
+
+msgid "Open user settings"
+msgstr "Felhasználói beállítások megnyitása"
+
+msgid "All Applications"
+msgstr "Minden alkalmazás"
+
+msgid "Applications updated."
+msgstr "Az alkalmazások frissültek."
+
+msgid "Icon:"
+msgstr "Ikon:"
+
+msgid "Change icon"
+msgstr "Ikon módosítása"
+
+msgid "Choose…"
+msgstr "Kiválasztás…"
+
+msgid "Clear Icon"
+msgstr "Alapértelmezett ikon"
+
+msgid "Switch tabs on hover"
+msgstr "Lapváltás rámutatáskor"
+
+msgid "Show applications by name"
+msgstr "Alkalmazások megjelenítése név szerint"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Keresés könyvjelzőkben, fájlokban és más találatokban is"
+
+msgid "Sort alphabetically"
+msgstr "Rendezés ábécésorrendben"
+
+msgid "Configure Search Plugins…"
+msgstr "Keresőbővítmények beállítása…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Húzza a lapokat a két mező között a megjelenítésükhöz vagy elrejtésükhöz. A látható lapok sorrendje is húzással módosítható."
+
+msgid "Active Tabs"
+msgstr "Aktív lapok"
+
+msgid "Inactive Tabs"
+msgstr "Inaktív lapok"
+
+msgid "Remove from Favorites"
+msgstr "Eltávolítás a Kedvencekből"
+
+msgid "Add to Favorites"
+msgstr "Hozzáadás a Kedvencekhez"
+
+msgid "On All Activities"
+msgstr "Minden aktivitáson"
+
+msgid "On the Current Activity"
+msgstr "A jelenlegi aktivitáson"
+
+msgid "Show in Favorites"
+msgstr "Megjelenítés a Kedvencekben"

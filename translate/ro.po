@@ -1,0 +1,102 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Generale"
+
+msgid "General:"
+msgstr "Generale:"
+
+msgid "Edit Applications…"
+msgstr "Modifică aplicații…"
+
+msgid "Favorites"
+msgstr "Favorite"
+
+msgid "Applications"
+msgstr "Aplicații"
+
+msgid "Computer"
+msgstr "Calculator"
+
+msgid "History"
+msgstr "Istoric"
+
+msgid "Often Used"
+msgstr "Folosite des"
+
+msgid "Leave"
+msgstr "Ieșire"
+
+msgid "Search…"
+msgstr "Caută…"
+
+msgid "Open user settings"
+msgstr "Deschide configurările utilizatorului"
+
+msgid "All Applications"
+msgstr "Toate aplicațiile"
+
+msgid "Applications updated."
+msgstr "Aplicațiile au fost actualizate."
+
+msgid "Icon:"
+msgstr "Pictogramă:"
+
+msgid "Change icon"
+msgstr "Schimbă pictograma"
+
+msgid "Choose…"
+msgstr "Alege…"
+
+msgid "Clear Icon"
+msgstr "Șterge pictograma"
+
+msgid "Switch tabs on hover"
+msgstr "Comută filele la trecerea cursorului"
+
+msgid "Show applications by name"
+msgstr "Arată aplicațiile după nume"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Extinde căutarea la semne de carte, fișiere și alte rezultate"
+
+msgid "Sort alphabetically"
+msgstr "Sortează alfabetic"
+
+msgid "Configure Search Plugins…"
+msgstr "Configurează extensiile de căutare…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Trageți filele între casete pentru a le arăta sau ascunde, sau reordonați "
+"filele vizibile prin tragere."
+
+msgid "Active Tabs"
+msgstr "File active"
+
+msgid "Inactive Tabs"
+msgstr "File inactive"
+
+msgid "Remove from Favorites"
+msgstr "Elimină din favorite"
+
+msgid "Add to Favorites"
+msgstr "Adaugă la favorite"
+
+msgid "On All Activities"
+msgstr "Pe toate activitățile"
+
+msgid "On the Current Activity"
+msgstr "Pe activitatea curentă"
+
+msgid "Show in Favorites"
+msgstr "Arată în favorite"

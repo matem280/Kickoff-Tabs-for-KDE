@@ -1,0 +1,102 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Algemeen"
+
+msgid "General:"
+msgstr "Algemeen:"
+
+msgid "Edit Applications…"
+msgstr "Toepassingen bewerken…"
+
+msgid "Favorites"
+msgstr "Favorieten"
+
+msgid "Applications"
+msgstr "Toepassingen"
+
+msgid "Computer"
+msgstr "Computer"
+
+msgid "History"
+msgstr "Geschiedenis"
+
+msgid "Often Used"
+msgstr "Vaak gebruikt"
+
+msgid "Leave"
+msgstr "Verlaten"
+
+msgid "Search…"
+msgstr "Zoeken…"
+
+msgid "Open user settings"
+msgstr "Gebruikersinstellingen openen"
+
+msgid "All Applications"
+msgstr "Alle toepassingen"
+
+msgid "Applications updated."
+msgstr "Toepassingen bijgewerkt."
+
+msgid "Icon:"
+msgstr "Pictogram:"
+
+msgid "Change icon"
+msgstr "Pictogram wijzigen"
+
+msgid "Choose…"
+msgstr "Kies…"
+
+msgid "Clear Icon"
+msgstr "Pictogram wissen"
+
+msgid "Switch tabs on hover"
+msgstr "Tabbladen wisselen bij aanwijzen"
+
+msgid "Show applications by name"
+msgstr "Toepassingen op naam tonen"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Zoeken uitbreiden naar bladwijzers, bestanden en andere resultaten"
+
+msgid "Sort alphabetically"
+msgstr "Alfabetisch sorteren"
+
+msgid "Configure Search Plugins…"
+msgstr "Zoekplug-ins configureren…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Sleep tabbladen tussen de vakken om ze te tonen of te verbergen, of wijzig "
+"de volgorde van de zichtbare tabbladen door ze te slepen."
+
+msgid "Active Tabs"
+msgstr "Actieve tabbladen"
+
+msgid "Inactive Tabs"
+msgstr "Inactieve tabbladen"
+
+msgid "Remove from Favorites"
+msgstr "Uit Favorieten verwijderen"
+
+msgid "Add to Favorites"
+msgstr "Aan Favorieten toevoegen"
+
+msgid "On All Activities"
+msgstr "Op alle activiteiten"
+
+msgid "On the Current Activity"
+msgstr "Op de huidige activiteit"
+
+msgid "Show in Favorites"
+msgstr "In Favorieten tonen"

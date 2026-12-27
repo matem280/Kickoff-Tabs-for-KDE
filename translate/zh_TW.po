@@ -1,0 +1,100 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "一般"
+
+msgid "General:"
+msgstr "一般："
+
+msgid "Edit Applications…"
+msgstr "編輯應用程式…"
+
+msgid "Favorites"
+msgstr "我的最愛"
+
+msgid "Applications"
+msgstr "應用程式"
+
+msgid "Computer"
+msgstr "電腦"
+
+msgid "History"
+msgstr "歷史紀錄"
+
+msgid "Often Used"
+msgstr "經常使用"
+
+msgid "Leave"
+msgstr "離開"
+
+msgid "Search…"
+msgstr "搜尋…"
+
+msgid "Open user settings"
+msgstr "開啟使用者設定"
+
+msgid "All Applications"
+msgstr "所有應用程式"
+
+msgid "Applications updated."
+msgstr "應用程式已更新。"
+
+msgid "Icon:"
+msgstr "圖示："
+
+msgid "Change icon"
+msgstr "變更圖示"
+
+msgid "Choose…"
+msgstr "選擇…"
+
+msgid "Clear Icon"
+msgstr "清除圖示"
+
+msgid "Switch tabs on hover"
+msgstr "滑鼠停留時切換分頁"
+
+msgid "Show applications by name"
+msgstr "以名稱顯示應用程式"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "將搜尋範圍擴展到書籤、檔案與其他結果"
+
+msgid "Sort alphabetically"
+msgstr "依字母順序排序"
+
+msgid "Configure Search Plugins…"
+msgstr "設定搜尋外掛…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr "在兩個方框之間拖曳分頁可顯示或隱藏它們，拖曳可見的分頁可調整順序。"
+
+msgid "Active Tabs"
+msgstr "啟用的分頁"
+
+msgid "Inactive Tabs"
+msgstr "停用的分頁"
+
+msgid "Remove from Favorites"
+msgstr "從我的最愛中移除"
+
+msgid "Add to Favorites"
+msgstr "新增到我的最愛"
+
+msgid "On All Activities"
+msgstr "所有活動"
+
+msgid "On the Current Activity"
+msgstr "在目前的活動"
+
+msgid "Show in Favorites"
+msgstr "在最愛中顯示"

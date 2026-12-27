@@ -1,0 +1,102 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Všeobecné"
+
+msgid "General:"
+msgstr "Všeobecné:"
+
+msgid "Edit Applications…"
+msgstr "Upraviť aplikácie…"
+
+msgid "Favorites"
+msgstr "Obľúbené"
+
+msgid "Applications"
+msgstr "Aplikácie"
+
+msgid "Computer"
+msgstr "Počítač"
+
+msgid "History"
+msgstr "História"
+
+msgid "Often Used"
+msgstr "Často používané"
+
+msgid "Leave"
+msgstr "Opustiť"
+
+msgid "Search…"
+msgstr "Hľadať…"
+
+msgid "Open user settings"
+msgstr "Otvoriť používateľské nastavenia"
+
+msgid "All Applications"
+msgstr "Všetky aplikácie"
+
+msgid "Applications updated."
+msgstr "Aplikácie boli aktualizované."
+
+msgid "Icon:"
+msgstr "Ikona:"
+
+msgid "Change icon"
+msgstr "Zmeniť ikonu"
+
+msgid "Choose…"
+msgstr "Zvoliť…"
+
+msgid "Clear Icon"
+msgstr "Vymazať ikonu"
+
+msgid "Switch tabs on hover"
+msgstr "Prepínať karty prejdením myši"
+
+msgid "Show applications by name"
+msgstr "Zobrazovať aplikácie podľa názvu"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Rozšíriť hľadanie na záložky, súbory a ďalšie výsledky"
+
+msgid "Sort alphabetically"
+msgstr "Zoradiť abecedne"
+
+msgid "Configure Search Plugins…"
+msgstr "Nastaviťs povolené doplnky pre vyhľadávanie…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Presunutím medzi poľami karty zobrazíte alebo skryjete. Presunutím možno "
+"zmeniť aj poradie viditeľných kariet."
+
+msgid "Active Tabs"
+msgstr "Aktívne karty"
+
+msgid "Inactive Tabs"
+msgstr "Neaktívne karty"
+
+msgid "Remove from Favorites"
+msgstr "Odstrániť z obľúbených"
+
+msgid "Add to Favorites"
+msgstr "Pridať do obľúbených"
+
+msgid "On All Activities"
+msgstr "Na všetkých aktivitách"
+
+msgid "On the Current Activity"
+msgstr "Na aktuálnej aktivite"
+
+msgid "Show in Favorites"
+msgstr "Zobraziť v obľúbených"

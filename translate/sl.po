@@ -1,0 +1,102 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Splošno"
+
+msgid "General:"
+msgstr "Splošno:"
+
+msgid "Edit Applications…"
+msgstr "Uredi aplikacije…"
+
+msgid "Favorites"
+msgstr "Priljubljene"
+
+msgid "Applications"
+msgstr "Aplikacije"
+
+msgid "Computer"
+msgstr "Računalnik"
+
+msgid "History"
+msgstr "Zgodovina"
+
+msgid "Often Used"
+msgstr "Pogosto uporabljeno"
+
+msgid "Leave"
+msgstr "Zapusti"
+
+msgid "Search…"
+msgstr "Iskanje …"
+
+msgid "Open user settings"
+msgstr "Odpri nastavitve uporabnika"
+
+msgid "All Applications"
+msgstr "Vse aplikacije"
+
+msgid "Applications updated."
+msgstr "Aplikacije so posodobljene."
+
+msgid "Icon:"
+msgstr "Ikona:"
+
+msgid "Change icon"
+msgstr "Spremeni ikono"
+
+msgid "Choose…"
+msgstr "Izberi…"
+
+msgid "Clear Icon"
+msgstr "Počisti ikono"
+
+msgid "Switch tabs on hover"
+msgstr "Preklopi zavihke ob prehodu miške"
+
+msgid "Show applications by name"
+msgstr "Prikaži aplikacije po imenu"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Razširi iskanje na zaznamke, datoteke in druge rezultate"
+
+msgid "Sort alphabetically"
+msgstr "Razvrsti po abecedi"
+
+msgid "Configure Search Plugins…"
+msgstr "Konfiguriraj vtičnike iskanja…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Povlecite zavihke med poljema, da jih prikažete ali skrijete, ali z "
+"vlečenjem spremenite vrstni red vidnih zavihkov."
+
+msgid "Active Tabs"
+msgstr "Dejavni zavihki"
+
+msgid "Inactive Tabs"
+msgstr "Nedejavni zavihki"
+
+msgid "Remove from Favorites"
+msgstr "Odstrani iz priljubljenih"
+
+msgid "Add to Favorites"
+msgstr "Dodaj med priljubljene"
+
+msgid "On All Activities"
+msgstr "Na vseh dejavnostih"
+
+msgid "On the Current Activity"
+msgstr "Na trenutni dejavnosti"
+
+msgid "Show in Favorites"
+msgstr "Pokaži v priljubljenih"

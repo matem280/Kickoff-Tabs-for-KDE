@@ -1,0 +1,102 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Allmänt"
+
+msgid "General:"
+msgstr "Allmänt:"
+
+msgid "Edit Applications…"
+msgstr "Redigera program…"
+
+msgid "Favorites"
+msgstr "Favoriter"
+
+msgid "Applications"
+msgstr "Program"
+
+msgid "Computer"
+msgstr "Dator"
+
+msgid "History"
+msgstr "Historik"
+
+msgid "Often Used"
+msgstr "Används ofta"
+
+msgid "Leave"
+msgstr "Lämna"
+
+msgid "Search…"
+msgstr "Sök…"
+
+msgid "Open user settings"
+msgstr "Visa användarinställningar"
+
+msgid "All Applications"
+msgstr "Alla program"
+
+msgid "Applications updated."
+msgstr "Programmen har uppdaterats."
+
+msgid "Icon:"
+msgstr "Ikon:"
+
+msgid "Change icon"
+msgstr "Ändra ikon"
+
+msgid "Choose…"
+msgstr "Välj…"
+
+msgid "Clear Icon"
+msgstr "Rensa ikon"
+
+msgid "Switch tabs on hover"
+msgstr "Byt flik när pekaren hålls över"
+
+msgid "Show applications by name"
+msgstr "Visa program enligt namn"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Utöka sökningen till bokmärken, filer och andra resultat"
+
+msgid "Sort alphabetically"
+msgstr "Sortera alfabetiskt"
+
+msgid "Configure Search Plugins…"
+msgstr "Anpassa sökinsticksprogram…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Dra flikar mellan rutorna för att visa eller dölja dem, eller ändra ordning "
+"på de synliga flikarna genom att dra dem."
+
+msgid "Active Tabs"
+msgstr "Aktiva flikar"
+
+msgid "Inactive Tabs"
+msgstr "Inaktiva flikar"
+
+msgid "Remove from Favorites"
+msgstr "Ta bort från favoriter"
+
+msgid "Add to Favorites"
+msgstr "Lägg till i favoriter"
+
+msgid "On All Activities"
+msgstr "För alla aktiviteter"
+
+msgid "On the Current Activity"
+msgstr "För aktuell aktivitet"
+
+msgid "Show in Favorites"
+msgstr "Visa i favoriter"

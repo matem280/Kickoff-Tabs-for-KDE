@@ -1,0 +1,102 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Geral"
+
+msgid "General:"
+msgstr "Geral:"
+
+msgid "Edit Applications…"
+msgstr "Editar aplicativos…"
+
+msgid "Favorites"
+msgstr "Favoritos"
+
+msgid "Applications"
+msgstr "Aplicativos"
+
+msgid "Computer"
+msgstr "Computador"
+
+msgid "History"
+msgstr "Histórico"
+
+msgid "Often Used"
+msgstr "Mais usados"
+
+msgid "Leave"
+msgstr "Sair"
+
+msgid "Search…"
+msgstr "Pesquisar…"
+
+msgid "Open user settings"
+msgstr "Abrir configurações do usuário"
+
+msgid "All Applications"
+msgstr "Todos os aplicativos"
+
+msgid "Applications updated."
+msgstr "Aplicativos atualizados."
+
+msgid "Icon:"
+msgstr "Ícone:"
+
+msgid "Change icon"
+msgstr "Alterar ícone"
+
+msgid "Choose…"
+msgstr "Escolher…"
+
+msgid "Clear Icon"
+msgstr "Limpar ícone"
+
+msgid "Switch tabs on hover"
+msgstr "Alternar abas ao passar o mouse"
+
+msgid "Show applications by name"
+msgstr "Mostrar aplicativos por nome"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Expandir a pesquisa para favoritos, arquivos e outros resultados"
+
+msgid "Sort alphabetically"
+msgstr "Ordenar alfabeticamente"
+
+msgid "Configure Search Plugins…"
+msgstr "Configurar os plugins de pesquisa…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Arraste as abas entre as caixas para mostrá-las ou ocultá-las, ou reordene "
+"as abas visíveis arrastando-as."
+
+msgid "Active Tabs"
+msgstr "Abas ativas"
+
+msgid "Inactive Tabs"
+msgstr "Abas inativas"
+
+msgid "Remove from Favorites"
+msgstr "Remover dos Favoritos"
+
+msgid "Add to Favorites"
+msgstr "Adicionar aos Favoritos"
+
+msgid "On All Activities"
+msgstr "Em todas as atividades"
+
+msgid "On the Current Activity"
+msgstr "Na atividade atual"
+
+msgid "Show in Favorites"
+msgstr "Mostrar nos Favoritos"

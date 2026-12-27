@@ -1,0 +1,102 @@
+# Partly taken from the KDE translation teams' work for plasma-desktop 6.6
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.1.0\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "General"
+msgstr "Загальне"
+
+msgid "General:"
+msgstr "Загальне:"
+
+msgid "Edit Applications…"
+msgstr "Змінити список програм…"
+
+msgid "Favorites"
+msgstr "Улюблене"
+
+msgid "Applications"
+msgstr "Програми"
+
+msgid "Computer"
+msgstr "Комп'ютер"
+
+msgid "History"
+msgstr "Журнал"
+
+msgid "Often Used"
+msgstr "Часто вживані"
+
+msgid "Leave"
+msgstr "Вихід"
+
+msgid "Search…"
+msgstr "Пошук…"
+
+msgid "Open user settings"
+msgstr "Відкрити параметри користувача"
+
+msgid "All Applications"
+msgstr "Усі програми"
+
+msgid "Applications updated."
+msgstr "Список програм оновлено."
+
+msgid "Icon:"
+msgstr "Піктограма:"
+
+msgid "Change icon"
+msgstr "Змінити піктограму"
+
+msgid "Choose…"
+msgstr "Вибрати…"
+
+msgid "Clear Icon"
+msgstr "Спорожнити піктограму"
+
+msgid "Switch tabs on hover"
+msgstr "Перемикати вкладки при наведенні"
+
+msgid "Show applications by name"
+msgstr "Показувати програми за назвою"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Шукати також у закладках, файлах та інших джерелах"
+
+msgid "Sort alphabetically"
+msgstr "Упорядкувати за абеткою"
+
+msgid "Configure Search Plugins…"
+msgstr "Налаштувати додатки пошуку…"
+
+msgid ""
+"Drag tabs between the boxes to show/hide them, or reorder the visible tabs "
+"by dragging."
+msgstr ""
+"Перетягуйте вкладки між полями, щоб показати або приховати їх. Порядок "
+"видимих вкладок також можна змінити перетягуванням."
+
+msgid "Active Tabs"
+msgstr "Активні вкладки"
+
+msgid "Inactive Tabs"
+msgstr "Неактивні вкладки"
+
+msgid "Remove from Favorites"
+msgstr "Вилучити з улюблених"
+
+msgid "Add to Favorites"
+msgstr "Додати до улюблених"
+
+msgid "On All Activities"
+msgstr "На усіх просторах дій"
+
+msgid "On the Current Activity"
+msgstr "На поточному просторі дій"
+
+msgid "Show in Favorites"
+msgstr "Показати в «Улюбленому»"
