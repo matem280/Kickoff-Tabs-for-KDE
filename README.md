@@ -46,6 +46,11 @@ The translations are in `translate/`. Many of the strings come from the KDE tran
 
 ## Credits and license
 
-The original Kickoff was written by Martin Gräßlin, Gregor Taetzner, Marco Martin, Sebastian Kügler, Eike Hein, Mikel Johnson, John Salatas and other KDE contributors; see the headers of the source files. Plasma 6 port by HASSEL Design Studio.
+Kickoff Tabs is a modified version of KDE's own Kickoff launcher, not an original work:
+
+- **Original:** [Kickoff from Plasma 5.20](https://invent.kde.org/plasma/plasma-desktop/-/tree/Plasma/5.20/applets/kickoff) (tag `v5.20.5` of KDE's plasma-desktop), licensed under GPL-2.0-or-later
+- **Original authors:** Martin Gräßlin, Gregor Taetzner, Marco Martin, Sebastian Kügler, Eike Hein, David Edmundson, John Salatas, Mikel Johnson and other KDE contributors. Their copyright notices are kept in the source files.
+- **Plasma 6 port:** HASSEL Design Studio, December 2026, with the help of AI (Claude)
+- **Inspired by:** [Legacy Kickoff](https://store.kde.org/p/1468103/) by Mikel Johnson, which kept the same menu alive on Plasma 5. No code was taken from that project.
 
 Licensed under [GPL-2.0-or-later](LICENSE). This is an independent project, not an official KDE release.
