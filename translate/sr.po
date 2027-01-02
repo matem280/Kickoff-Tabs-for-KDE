@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "General"
+msgstr "Опште"
+
+msgid "General:"
+msgstr "Опште:"
+
+msgid "Edit Applications…"
+msgstr "Уреди програме…"
+
+msgid "Favorites"
+msgstr "Омиљено"
+
+msgid "Applications"
+msgstr "Програми"
+
+msgid "Computer"
+msgstr "Рачунар"
+
+msgid "History"
+msgstr "Историјат"
+
+msgid "Often Used"
+msgstr "Често коришћено"
+
+msgid "Leave"
+msgstr "Напусти"
+
+msgid "Search…"
+msgstr "Тражи…"
+
+msgid "Open user settings"
+msgstr "Отвори корисничка подешавања"
+
+msgid "All Applications"
+msgstr "Сви програми"
+
+msgid "Applications updated."
+msgstr "Програми су ажурирани."
+
+msgid "Icon:"
+msgstr "Иконица:"
+
+msgid "Change icon"
+msgstr "Промени иконицу"
+
+msgid "Choose…"
+msgstr "Изабери…"
+
+msgid "Clear Icon"
+msgstr "Очисти иконицу"
+
+msgid "Switch tabs on hover"
+msgstr "Мењај језичке преласком миша"
+
+msgid "Show applications by name"
+msgstr "Прикажи програме по имену"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Прошири претрагу на обележиваче, фајлове и друге резултате"
+
+msgid "Sort alphabetically"
+msgstr "Поређај по азбуци"
+
+msgid "Configure Search Plugins…"
+msgstr "Подеси прикључке претраге…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Превуците језичке између оквира да бисте их приказали или сакрили, или превлачењем промените редослед видљивих језичака."
+
+msgid "Active Tabs"
+msgstr "Активни језичци"
+
+msgid "Inactive Tabs"
+msgstr "Неактивни језичци"
+
+msgid "Remove from Favorites"
+msgstr "Уклони из омиљених"
+
+msgid "Add to Favorites"
+msgstr "Додај у омиљене"
+
+msgid "On All Activities"
+msgstr "На свим активностима"
+
+msgid "On the Current Activity"
+msgstr "На тренутној активности"
+
+msgid "Show in Favorites"
+msgstr "Прикажи у омиљеним"

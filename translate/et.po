@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "General"
+msgstr "Üldine"
+
+msgid "General:"
+msgstr "Üldine:"
+
+msgid "Edit Applications…"
+msgstr "Muuda rakendusi…"
+
+msgid "Favorites"
+msgstr "Lemmikud"
+
+msgid "Applications"
+msgstr "Rakendused"
+
+msgid "Computer"
+msgstr "Arvuti"
+
+msgid "History"
+msgstr "Ajalugu"
+
+msgid "Often Used"
+msgstr "Sageli kasutatud"
+
+msgid "Leave"
+msgstr "Lahku"
+
+msgid "Search…"
+msgstr "Otsi…"
+
+msgid "Open user settings"
+msgstr "Ava kasutaja seadistused"
+
+msgid "All Applications"
+msgstr "Kõik rakendused"
+
+msgid "Applications updated."
+msgstr "Rakendused on uuendatud."
+
+msgid "Icon:"
+msgstr "Ikoon:"
+
+msgid "Change icon"
+msgstr "Muuda ikooni"
+
+msgid "Choose…"
+msgstr "Vali…"
+
+msgid "Clear Icon"
+msgstr "Puhasta ikoon"
+
+msgid "Switch tabs on hover"
+msgstr "Kaartide vahetamine hiirega üle liikudes"
+
+msgid "Show applications by name"
+msgstr "Rakenduste näitamine nime järgi"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Otsing ka järjehoidjatest, failidest ja muudest tulemustest"
+
+msgid "Sort alphabetically"
+msgstr "Tähestikuline järjestus"
+
+msgid "Configure Search Plugins…"
+msgstr "Otsingupluginate seadistamine…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Lohista kaarte kastide vahel nende näitamiseks või peitmiseks või muuda nähtavate kaartide järjekorda lohistades."
+
+msgid "Active Tabs"
+msgstr "Aktiivsed kaardid"
+
+msgid "Inactive Tabs"
+msgstr "Mitteaktiivsed kaardid"
+
+msgid "Remove from Favorites"
+msgstr "Eemalda lemmikute seast"
+
+msgid "Add to Favorites"
+msgstr "Lisa lemmikute sekka"
+
+msgid "On All Activities"
+msgstr "Kõigis tegevustes"
+
+msgid "On the Current Activity"
+msgstr "Aktiivses tegevuses"
+
+msgid "Show in Favorites"
+msgstr "Näita lemmikutes"

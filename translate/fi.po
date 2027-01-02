@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "General"
+msgstr "Yleistä"
+
+msgid "General:"
+msgstr "Yleistä:"
+
+msgid "Edit Applications…"
+msgstr "Muokkaa sovelluksia…"
+
+msgid "Favorites"
+msgstr "Suosikit"
+
+msgid "Applications"
+msgstr "Sovellukset"
+
+msgid "Computer"
+msgstr "Tietokone"
+
+msgid "History"
+msgstr "Historia"
+
+msgid "Often Used"
+msgstr "Usein käytetyt"
+
+msgid "Leave"
+msgstr "Poistu"
+
+msgid "Search…"
+msgstr "Etsi…"
+
+msgid "Open user settings"
+msgstr "Avaa käyttäjäasetukset"
+
+msgid "All Applications"
+msgstr "Kaikki sovellukset"
+
+msgid "Applications updated."
+msgstr "Sovellukset päivitettiin."
+
+msgid "Icon:"
+msgstr "Kuvake:"
+
+msgid "Change icon"
+msgstr "Vaihda kuvake"
+
+msgid "Choose…"
+msgstr "Valitse…"
+
+msgid "Clear Icon"
+msgstr "Poista kuvake"
+
+msgid "Switch tabs on hover"
+msgstr "Vaihda välilehteä osoitettaessa"
+
+msgid "Show applications by name"
+msgstr "Näytä sovellukset nimen mukaan"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Laajenna haku kirjanmerkkeihin, tiedostoihin ja muihin tuloksiin"
+
+msgid "Sort alphabetically"
+msgstr "Järjestä aakkosittain"
+
+msgid "Configure Search Plugins…"
+msgstr "Hakuliitännäisten asetukset…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Näytä tai piilota välilehtiä vetämällä niitä laatikosta toiseen, tai järjestä näkyvät välilehdet uudelleen vetämällä."
+
+msgid "Active Tabs"
+msgstr "Näkyvät välilehdet"
+
+msgid "Inactive Tabs"
+msgstr "Piilotetut välilehdet"
+
+msgid "Remove from Favorites"
+msgstr "Poista suosikeista"
+
+msgid "Add to Favorites"
+msgstr "Lisää suosikkeihin"
+
+msgid "On All Activities"
+msgstr "Kaikissa aktiviteeteissa"
+
+msgid "On the Current Activity"
+msgstr "Nykyisessä aktiviteetissa"
+
+msgid "Show in Favorites"
+msgstr "Näytä suosikeissa"

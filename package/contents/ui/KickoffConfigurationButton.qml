@@ -30,8 +30,11 @@ Item {
         Kirigami.Icon {
             id: iconElement
             anchors.horizontalCenter: parent.horizontalCenter
-            width: Kirigami.Units.iconSizes.medium
+            width: Math.round(Kirigami.Units.iconSizes.smallMedium * 28 / 22)
             height: width
+            roundToIconSize: false
+            isMask: true
+            color: Kirigami.Theme.textColor
         }
 
         QQC2.Label {

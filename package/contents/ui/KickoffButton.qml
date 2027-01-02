@@ -33,8 +33,12 @@ Item {
 
         Kirigami.Icon {
             anchors.horizontalCenter: parent.horizontalCenter
-            width: Kirigami.Units.iconSizes.smallMedium
+            // Between the standard 22 and 32 pixel sizes, with icons drawn for exactly this size
+            width: Math.round(Kirigami.Units.iconSizes.smallMedium * 28 / 22)
             height: width
+            roundToIconSize: false
+            isMask: true
+            color: Kirigami.Theme.textColor
             source: button.iconSource
         }
 

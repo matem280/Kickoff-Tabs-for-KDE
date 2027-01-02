@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "General"
+msgstr "Opće"
+
+msgid "General:"
+msgstr "Opće:"
+
+msgid "Edit Applications…"
+msgstr "Uredi aplikacije…"
+
+msgid "Favorites"
+msgstr "Omiljeno"
+
+msgid "Applications"
+msgstr "Aplikacije"
+
+msgid "Computer"
+msgstr "Računalo"
+
+msgid "History"
+msgstr "Povijest"
+
+msgid "Often Used"
+msgstr "Često korišteno"
+
+msgid "Leave"
+msgstr "Napusti"
+
+msgid "Search…"
+msgstr "Traži…"
+
+msgid "Open user settings"
+msgstr "Otvori korisničke postavke"
+
+msgid "All Applications"
+msgstr "Sve aplikacije"
+
+msgid "Applications updated."
+msgstr "Aplikacije su ažurirane."
+
+msgid "Icon:"
+msgstr "Ikona:"
+
+msgid "Change icon"
+msgstr "Promijeni ikonu"
+
+msgid "Choose…"
+msgstr "Odaberi…"
+
+msgid "Clear Icon"
+msgstr "Ukloni ikonu"
+
+msgid "Switch tabs on hover"
+msgstr "Promijeni karticu prelaskom miša"
+
+msgid "Show applications by name"
+msgstr "Prikaži aplikacije po nazivu"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Proširi pretragu na knjižne oznake, datoteke i druge rezultate"
+
+msgid "Sort alphabetically"
+msgstr "Poredaj abecedno"
+
+msgid "Configure Search Plugins…"
+msgstr "Podesi dodatke za pretraživanje…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Povucite kartice između okvira kako biste ih prikazali ili sakrili, ili povlačenjem promijenite redoslijed vidljivih kartica."
+
+msgid "Active Tabs"
+msgstr "Aktivne kartice"
+
+msgid "Inactive Tabs"
+msgstr "Neaktivne kartice"
+
+msgid "Remove from Favorites"
+msgstr "Ukloni iz omiljenih"
+
+msgid "Add to Favorites"
+msgstr "Dodaj u omiljene"
+
+msgid "On All Activities"
+msgstr "Na svim aktivnostima"
+
+msgid "On the Current Activity"
+msgstr "Na trenutačnoj aktivnosti"
+
+msgid "Show in Favorites"
+msgstr "Prikaži u omiljenima"

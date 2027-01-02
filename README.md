@@ -16,7 +16,7 @@ The classic tabbed Kickoff application launcher, back on Plasma 6: favorites, ap
 - Reorder favorites by dragging them
 - Adapts to panels on any screen edge
 - Follows your Plasma style and color scheme, light or dark
-- Available in 22 languages
+- Available in 40 languages
 
 ## Requirements
 
@@ -29,6 +29,8 @@ git clone https://github.com/matem280/Kickoff-Tabs-for-KDE.git
 cd Kickoff-Tabs-for-KDE
 kpackagetool6 -t Plasma/Applet -i package
 ```
+
+If `kpackagetool6` is missing on Ubuntu, Linux Mint or Debian, run `sudo apt install kpackagetool6` first.
 
 Then right-click your current launcher, choose **Show Alternatives…** and pick **Kickoff Tabs**.
 

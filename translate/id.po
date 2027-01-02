@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "General"
+msgstr "Umum"
+
+msgid "General:"
+msgstr "Umum:"
+
+msgid "Edit Applications…"
+msgstr "Edit Aplikasi…"
+
+msgid "Favorites"
+msgstr "Favorit"
+
+msgid "Applications"
+msgstr "Aplikasi"
+
+msgid "Computer"
+msgstr "Komputer"
+
+msgid "History"
+msgstr "Riwayat"
+
+msgid "Often Used"
+msgstr "Sering Dipakai"
+
+msgid "Leave"
+msgstr "Keluar"
+
+msgid "Search…"
+msgstr "Cari…"
+
+msgid "Open user settings"
+msgstr "Buka setelan pengguna"
+
+msgid "All Applications"
+msgstr "Semua Aplikasi"
+
+msgid "Applications updated."
+msgstr "Aplikasi telah diperbarui."
+
+msgid "Icon:"
+msgstr "Ikon:"
+
+msgid "Change icon"
+msgstr "Ubah Ikon"
+
+msgid "Choose…"
+msgstr "Pilih…"
+
+msgid "Clear Icon"
+msgstr "Bersihkan Ikon"
+
+msgid "Switch tabs on hover"
+msgstr "Beralih tab saat kursor di atasnya"
+
+msgid "Show applications by name"
+msgstr "Tampilkan aplikasi berdasarkan nama"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Perluas pencarian ke markah, berkas, dan hasil lainnya"
+
+msgid "Sort alphabetically"
+msgstr "Urutkan menurut abjad"
+
+msgid "Configure Search Plugins…"
+msgstr "Konfigurasi Plugin Pencarian…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Seret tab di antara kotak untuk menampilkan atau menyembunyikannya, atau seret tab yang terlihat untuk mengubah urutannya."
+
+msgid "Active Tabs"
+msgstr "Tab Aktif"
+
+msgid "Inactive Tabs"
+msgstr "Tab Nonaktif"
+
+msgid "Remove from Favorites"
+msgstr "Hapus dari Favorit"
+
+msgid "Add to Favorites"
+msgstr "Tambahkan ke Favorit"
+
+msgid "On All Activities"
+msgstr "Di Semua Aktivitas"
+
+msgid "On the Current Activity"
+msgstr "Di Aktivitas Saat Ini"
+
+msgid "Show in Favorites"
+msgstr "Tampilkan di Favorit"

@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "General"
+msgstr "Generelt"
+
+msgid "General:"
+msgstr "Generelt:"
+
+msgid "Edit Applications…"
+msgstr "Redigér programmer…"
+
+msgid "Favorites"
+msgstr "Favoritter"
+
+msgid "Applications"
+msgstr "Programmer"
+
+msgid "Computer"
+msgstr "Computer"
+
+msgid "History"
+msgstr "Historik"
+
+msgid "Often Used"
+msgstr "Ofte brugt"
+
+msgid "Leave"
+msgstr "Forlad"
+
+msgid "Search…"
+msgstr "Søg…"
+
+msgid "Open user settings"
+msgstr "Åbn brugerindstillinger"
+
+msgid "All Applications"
+msgstr "Alle programmer"
+
+msgid "Applications updated."
+msgstr "Programmerne er opdateret."
+
+msgid "Icon:"
+msgstr "Ikon:"
+
+msgid "Change icon"
+msgstr "Skift ikon"
+
+msgid "Choose…"
+msgstr "Vælg…"
+
+msgid "Clear Icon"
+msgstr "Ryd ikon"
+
+msgid "Switch tabs on hover"
+msgstr "Skift faneblad når musen holdes over"
+
+msgid "Show applications by name"
+msgstr "Vis programmer efter navn"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Udvid søgningen til bogmærker, filer og andre resultater"
+
+msgid "Sort alphabetically"
+msgstr "Sortér alfabetisk"
+
+msgid "Configure Search Plugins…"
+msgstr "Indstil søge-plugins…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Træk faneblade mellem felterne for at vise eller skjule dem, eller omarrangér de synlige faneblade ved at trække dem."
+
+msgid "Active Tabs"
+msgstr "Aktive faneblade"
+
+msgid "Inactive Tabs"
+msgstr "Inaktive faneblade"
+
+msgid "Remove from Favorites"
+msgstr "Fjern fra favoritter"
+
+msgid "Add to Favorites"
+msgstr "Føj til favoritter"
+
+msgid "On All Activities"
+msgstr "På alle aktiviteter"
+
+msgid "On the Current Activity"
+msgstr "På den aktuelle aktivitet"
+
+msgid "Show in Favorites"
+msgstr "Vis i favoritter"

@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+msgid "General"
+msgstr "Vispārīgi"
+
+msgid "General:"
+msgstr "Vispārīgi:"
+
+msgid "Edit Applications…"
+msgstr "Rediģēt programmas…"
+
+msgid "Favorites"
+msgstr "Iecienītās"
+
+msgid "Applications"
+msgstr "Programmas"
+
+msgid "Computer"
+msgstr "Dators"
+
+msgid "History"
+msgstr "Vēsture"
+
+msgid "Often Used"
+msgstr "Bieži lietotās"
+
+msgid "Leave"
+msgstr "Iziet"
+
+msgid "Search…"
+msgstr "Meklēt…"
+
+msgid "Open user settings"
+msgstr "Atvērt lietotāja iestatījumus"
+
+msgid "All Applications"
+msgstr "Visas programmas"
+
+msgid "Applications updated."
+msgstr "Programmas ir atjauninātas."
+
+msgid "Icon:"
+msgstr "Ikona:"
+
+msgid "Change icon"
+msgstr "Mainīt ikonu"
+
+msgid "Choose…"
+msgstr "Izvēlēties…"
+
+msgid "Clear Icon"
+msgstr "Notīrīt ikonu"
+
+msgid "Switch tabs on hover"
+msgstr "Pārslēgt cilnes, uzbraucot ar peli"
+
+msgid "Show applications by name"
+msgstr "Rādīt programmas pēc nosaukumiem"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Paplašināt meklēšanu ar grāmatzīmēm, failiem un citiem rezultātiem"
+
+msgid "Sort alphabetically"
+msgstr "Kārtot alfabētiski"
+
+msgid "Configure Search Plugins…"
+msgstr "Konfigurēt meklēšanas spraudņus…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Velciet cilnes starp lodziņiem, lai tās parādītu vai paslēptu, vai velkot mainiet redzamo ciļņu secību."
+
+msgid "Active Tabs"
+msgstr "Aktīvās cilnes"
+
+msgid "Inactive Tabs"
+msgstr "Neaktīvās cilnes"
+
+msgid "Remove from Favorites"
+msgstr "Noņemt no iecienītajām"
+
+msgid "Add to Favorites"
+msgstr "Pievienot iecienītajām"
+
+msgid "On All Activities"
+msgstr "Visās aktivitātēs"
+
+msgid "On the Current Activity"
+msgstr "Pašreizējā aktivitātē"
+
+msgid "Show in Favorites"
+msgstr "Rādīt iecienītajās"

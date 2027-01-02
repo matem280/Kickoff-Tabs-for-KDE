@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "General"
+msgstr "सामान्य"
+
+msgid "General:"
+msgstr "सामान्य:"
+
+msgid "Edit Applications…"
+msgstr "अनुप्रयोग संपादित करें…"
+
+msgid "Favorites"
+msgstr "पसंदीदा"
+
+msgid "Applications"
+msgstr "अनुप्रयोग"
+
+msgid "Computer"
+msgstr "कम्प्यूटर"
+
+msgid "History"
+msgstr "इतिहास"
+
+msgid "Often Used"
+msgstr "अक्सर प्रयुक्त"
+
+msgid "Leave"
+msgstr "बाहर जाएँ"
+
+msgid "Search…"
+msgstr "खोजें…"
+
+msgid "Open user settings"
+msgstr "उपयोक्ता सेटिंग्स खोलें"
+
+msgid "All Applications"
+msgstr "सभी अनुप्रयोग"
+
+msgid "Applications updated."
+msgstr "अनुप्रयोग अद्यतन किए गए।"
+
+msgid "Icon:"
+msgstr "प्रतीक :"
+
+msgid "Change icon"
+msgstr "प्रतीक बदलें"
+
+msgid "Choose…"
+msgstr "चुनें…"
+
+msgid "Clear Icon"
+msgstr "प्रतीक हटाएँ"
+
+msgid "Switch tabs on hover"
+msgstr "माउस ऊपर लाने पर टैब बदलें"
+
+msgid "Show applications by name"
+msgstr "अनुप्रयोगों को नाम से दिखाएँ"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "खोज में पुस्तचिह्न, फ़ाइलें और अन्य परिणाम भी शामिल करें"
+
+msgid "Sort alphabetically"
+msgstr "वर्णक्रम में छाँटें"
+
+msgid "Configure Search Plugins…"
+msgstr "खोज प्लगिन कॉन्फ़िगर करें…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "टैब दिखाने या छिपाने के लिए उन्हें बक्सों के बीच खींचें, या दिखाई देने वाले टैब को खींचकर उनका क्रम बदलें।"
+
+msgid "Active Tabs"
+msgstr "सक्रिय टैब"
+
+msgid "Inactive Tabs"
+msgstr "निष्क्रिय टैब"
+
+msgid "Remove from Favorites"
+msgstr "पसंदीदा सूची से हटाएँ"
+
+msgid "Add to Favorites"
+msgstr "पसंदीदा सूची में जोड़ें"
+
+msgid "On All Activities"
+msgstr "सभी गतिविधियों पर"
+
+msgid "On the Current Activity"
+msgstr "वर्तमान गतिविधि पर"
+
+msgid "Show in Favorites"
+msgstr "पसंदीदा में दिखाएँ"

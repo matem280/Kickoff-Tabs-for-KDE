@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "General"
+msgstr "عامّ"
+
+msgid "General:"
+msgstr "عام:"
+
+msgid "Edit Applications…"
+msgstr "حرّر التّطبيقات…"
+
+msgid "Favorites"
+msgstr "المفضّلة"
+
+msgid "Applications"
+msgstr "التّطبيقات"
+
+msgid "Computer"
+msgstr "الحاسوب"
+
+msgid "History"
+msgstr "التّأريخ"
+
+msgid "Often Used"
+msgstr "كثيرة الاستخدام"
+
+msgid "Leave"
+msgstr "غادر"
+
+msgid "Search…"
+msgstr "ابحث…"
+
+msgid "Open user settings"
+msgstr "افتح إعدادات المستخدم"
+
+msgid "All Applications"
+msgstr "كلّ التّطبيقات"
+
+msgid "Applications updated."
+msgstr "حُدّثت التّطبيقات."
+
+msgid "Icon:"
+msgstr "الأيقونة:"
+
+msgid "Change icon"
+msgstr "غيّر الأيقونة"
+
+msgid "Choose…"
+msgstr "اختر…"
+
+msgid "Clear Icon"
+msgstr "امحُ الأيقونة"
+
+msgid "Switch tabs on hover"
+msgstr "بدّل الألسنة عند التّحويم"
+
+msgid "Show applications by name"
+msgstr "أظهر التطبيقات بالاسم"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "وسّع البحث ليشمل العلامات والملفّات ونتائج أخرى"
+
+msgid "Sort alphabetically"
+msgstr "افرز أبجديًّا"
+
+msgid "Configure Search Plugins…"
+msgstr "اضبط ملحقات البحث…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "اسحب الألسنة بين الصّندوقين لإظهارها أو إخفائها، أو أعد ترتيب الألسنة الظّاهرة بسحبها."
+
+msgid "Active Tabs"
+msgstr "الألسنة النّشطة"
+
+msgid "Inactive Tabs"
+msgstr "الألسنة غير النّشطة"
+
+msgid "Remove from Favorites"
+msgstr "أزل من المفضّلة"
+
+msgid "Add to Favorites"
+msgstr "أضف إلى المفضّلة"
+
+msgid "On All Activities"
+msgstr "في كلّ الأنشطة"
+
+msgid "On the Current Activity"
+msgstr "في النّشاط الحاليّ"
+
+msgid "Show in Favorites"
+msgstr "أظهر في المفضّلة"

@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "General"
+msgstr "כללי"
+
+msgid "General:"
+msgstr "כללי:"
+
+msgid "Edit Applications…"
+msgstr "עריכת יישומים…"
+
+msgid "Favorites"
+msgstr "מועדפים"
+
+msgid "Applications"
+msgstr "יישומים"
+
+msgid "Computer"
+msgstr "מחשב"
+
+msgid "History"
+msgstr "היסטוריה"
+
+msgid "Often Used"
+msgstr "בשימוש תדיר"
+
+msgid "Leave"
+msgstr "יציאה"
+
+msgid "Search…"
+msgstr "חיפוש…"
+
+msgid "Open user settings"
+msgstr "פתיחת הגדרות משתמש"
+
+msgid "All Applications"
+msgstr "כל היישומים"
+
+msgid "Applications updated."
+msgstr "היישומים עודכנו."
+
+msgid "Icon:"
+msgstr "סמל:"
+
+msgid "Change icon"
+msgstr "שינוי סמל"
+
+msgid "Choose…"
+msgstr "בחירה…"
+
+msgid "Clear Icon"
+msgstr "פינוי הסמל"
+
+msgid "Switch tabs on hover"
+msgstr "החלפת לשוניות בריחוף"
+
+msgid "Show applications by name"
+msgstr "הצגת יישומים לפי שמות"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "הרחבת החיפוש לסימניות, קבצים ותוצאות נוספות"
+
+msgid "Sort alphabetically"
+msgstr "מיון לפי האלפבית"
+
+msgid "Configure Search Plugins…"
+msgstr "הגדרת תוספי חיפוש…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "יש לגרור לשוניות בין התיבות כדי להציג או להסתיר אותן, או לגרור את הלשוניות הגלויות כדי לשנות את סדרן."
+
+msgid "Active Tabs"
+msgstr "לשוניות פעילות"
+
+msgid "Inactive Tabs"
+msgstr "לשוניות לא פעילות"
+
+msgid "Remove from Favorites"
+msgstr "הסרה מהמועדפים"
+
+msgid "Add to Favorites"
+msgstr "הוספה למועדפים"
+
+msgid "On All Activities"
+msgstr "בכל הפעילויות"
+
+msgid "On the Current Activity"
+msgstr "בפעילות הנוכחית"
+
+msgid "Show in Favorites"
+msgstr "הצגה במועדפים"

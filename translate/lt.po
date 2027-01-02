@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "General"
+msgstr "Bendra"
+
+msgid "General:"
+msgstr "Bendra:"
+
+msgid "Edit Applications…"
+msgstr "Taisyti programas…"
+
+msgid "Favorites"
+msgstr "Žymelės"
+
+msgid "Applications"
+msgstr "Programos"
+
+msgid "Computer"
+msgstr "Kompiuteris"
+
+msgid "History"
+msgstr "Istorija"
+
+msgid "Often Used"
+msgstr "Dažnai naudojami"
+
+msgid "Leave"
+msgstr "Išeiti"
+
+msgid "Search…"
+msgstr "Ieškoti…"
+
+msgid "Open user settings"
+msgstr "Atverti naudotojo nuostatas"
+
+msgid "All Applications"
+msgstr "Visos programos"
+
+msgid "Applications updated."
+msgstr "Programos atnaujintos."
+
+msgid "Icon:"
+msgstr "Piktograma:"
+
+msgid "Change icon"
+msgstr "Keisti piktogramą"
+
+msgid "Choose…"
+msgstr "Pasirinkti…"
+
+msgid "Clear Icon"
+msgstr "Išvalyti piktogramą"
+
+msgid "Switch tabs on hover"
+msgstr "Perjungti korteles užvedus pelę"
+
+msgid "Show applications by name"
+msgstr "Rodyti programas pagal pavadinimą"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Išplėsti paiešką į adresyno žymeles, failus ir kitus rezultatus"
+
+msgid "Sort alphabetically"
+msgstr "Rikiuoti pagal abėcėlę"
+
+msgid "Configure Search Plugins…"
+msgstr "Konfigūruoti paieškos įskiepius…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Vilkite korteles tarp laukų, kad jas parodytumėte ar paslėptumėte, arba vilkdami pakeiskite matomų kortelių tvarką."
+
+msgid "Active Tabs"
+msgstr "Aktyvios kortelės"
+
+msgid "Inactive Tabs"
+msgstr "Neaktyvios kortelės"
+
+msgid "Remove from Favorites"
+msgstr "Pašalinti iš žymelių"
+
+msgid "Add to Favorites"
+msgstr "Įtraukti į žymeles"
+
+msgid "On All Activities"
+msgstr "Visose veiklose"
+
+msgid "On the Current Activity"
+msgstr "Dabartinėje veikloje"
+
+msgid "Show in Favorites"
+msgstr "Rodyti žymelėse"

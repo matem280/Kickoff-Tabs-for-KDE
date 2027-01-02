@@ -20,7 +20,8 @@ import org.kde.kirigami as Kirigami
 Item {
     id: root
 
-    readonly property int popupWidth: Kirigami.Units.gridUnit * 26
+    // Six tabs need more room for their names
+    readonly property int popupWidth: Kirigami.Units.gridUnit * (verticalTabs ? 26 : Math.max(26, tabs.length * 4.8))
     readonly property int popupHeight: Kirigami.Units.gridUnit * 34
 
     Layout.minimumWidth: popupWidth
@@ -109,17 +110,17 @@ Item {
     function tabDefinition(name) {
         switch (name) {
         case "bookmark":
-            return { icon: "bookmarks-symbolic", text: i18n("Favorites") };
+            return { icon: Qt.resolvedUrl("icons/kickoff-tab-bookmark.svg"), text: i18n("Favorites") };
         case "application":
-            return { icon: "applications-all-symbolic", text: i18n("Applications") };
+            return { icon: Qt.resolvedUrl("icons/kickoff-tab-application.svg"), text: i18n("Applications") };
         case "computer":
-            return { icon: lidDetector.item?.hasLid ? "computer-laptop-symbolic" : "computer-symbolic", text: i18n("Computer") };
+            return { icon: Qt.resolvedUrl(lidDetector.item?.hasLid ? "icons/kickoff-tab-laptop.svg" : "icons/kickoff-tab-computer.svg"), text: i18n("Computer") };
         case "used":
-            return { icon: "view-history-symbolic", text: i18n("History") };
+            return { icon: Qt.resolvedUrl("icons/kickoff-tab-used.svg"), text: i18n("History") };
         case "oftenUsed":
-            return { icon: "office-chart-pie-symbolic", text: i18n("Often Used") };
+            return { icon: Qt.resolvedUrl("icons/kickoff-tab-oftenUsed.svg"), text: i18n("Often Used") };
         case "leave":
-            return { icon: "system-log-out-symbolic", text: i18n("Leave") };
+            return { icon: Qt.resolvedUrl("icons/kickoff-tab-leave.svg"), text: i18n("Leave") };
         }
         return { icon: "", text: "" };
     }

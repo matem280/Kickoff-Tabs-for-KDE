@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "General"
+msgstr "General"
+
+msgid "General:"
+msgstr "General:"
+
+msgid "Edit Applications…"
+msgstr "Edita les aplicacions…"
+
+msgid "Favorites"
+msgstr "Preferits"
+
+msgid "Applications"
+msgstr "Aplicacions"
+
+msgid "Computer"
+msgstr "Ordinador"
+
+msgid "History"
+msgstr "Historial"
+
+msgid "Often Used"
+msgstr "Ús freqüent"
+
+msgid "Leave"
+msgstr "Surt"
+
+msgid "Search…"
+msgstr "Cerca…"
+
+msgid "Open user settings"
+msgstr "Obre la configuració de l'usuari"
+
+msgid "All Applications"
+msgstr "Totes les aplicacions"
+
+msgid "Applications updated."
+msgstr "S'han actualitzat les aplicacions."
+
+msgid "Icon:"
+msgstr "Icona:"
+
+msgid "Change icon"
+msgstr "Canvia la icona"
+
+msgid "Choose…"
+msgstr "Trieu…"
+
+msgid "Clear Icon"
+msgstr "Neteja la icona"
+
+msgid "Switch tabs on hover"
+msgstr "Canvia de pestanya en passar-hi per sobre"
+
+msgid "Show applications by name"
+msgstr "Mostra les aplicacions per nom"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Amplia la cerca a les adreces d'interès, els fitxers i altres resultats"
+
+msgid "Sort alphabetically"
+msgstr "Ordena alfabèticament"
+
+msgid "Configure Search Plugins…"
+msgstr "Configura els connectors de cerca…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Arrossegueu les pestanyes entre els quadres per a mostrar-les o ocultar-les, o reordeneu les pestanyes visibles arrossegant-les."
+
+msgid "Active Tabs"
+msgstr "Pestanyes actives"
+
+msgid "Inactive Tabs"
+msgstr "Pestanyes inactives"
+
+msgid "Remove from Favorites"
+msgstr "Elimina dels preferits"
+
+msgid "Add to Favorites"
+msgstr "Afegeix als preferits"
+
+msgid "On All Activities"
+msgstr "A totes les activitats"
+
+msgid "On the Current Activity"
+msgstr "A l'activitat actual"
+
+msgid "Show in Favorites"
+msgstr "Mostra als preferits"

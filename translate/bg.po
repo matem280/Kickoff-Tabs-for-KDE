@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "General"
+msgstr "Общи"
+
+msgid "General:"
+msgstr "Общи:"
+
+msgid "Edit Applications…"
+msgstr "Редактиране на приложения…"
+
+msgid "Favorites"
+msgstr "Предпочитани"
+
+msgid "Applications"
+msgstr "Приложения"
+
+msgid "Computer"
+msgstr "Компютър"
+
+msgid "History"
+msgstr "История"
+
+msgid "Often Used"
+msgstr "Често използвани"
+
+msgid "Leave"
+msgstr "Напускане"
+
+msgid "Search…"
+msgstr "Търсене…"
+
+msgid "Open user settings"
+msgstr "Потребителски настройки"
+
+msgid "All Applications"
+msgstr "Всички приложения"
+
+msgid "Applications updated."
+msgstr "Приложенията са обновени."
+
+msgid "Icon:"
+msgstr "Икона:"
+
+msgid "Change icon"
+msgstr "Промяна на иконата"
+
+msgid "Choose…"
+msgstr "Избиране…"
+
+msgid "Clear Icon"
+msgstr "Изчистване на икона"
+
+msgid "Switch tabs on hover"
+msgstr "Превключване на разделите при посочване"
+
+msgid "Show applications by name"
+msgstr "Показване на приложенията по име"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Разширяване на търсенето с отметки, файлове и други резултати"
+
+msgid "Sort alphabetically"
+msgstr "Сортиране по азбучен ред"
+
+msgid "Configure Search Plugins…"
+msgstr "Конфигуриране на приставки за търсене…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Плъзгайте разделите между полетата, за да ги покажете или скриете, или променете реда на видимите раздели чрез плъзгане."
+
+msgid "Active Tabs"
+msgstr "Активни раздели"
+
+msgid "Inactive Tabs"
+msgstr "Неактивни раздели"
+
+msgid "Remove from Favorites"
+msgstr "Премахване от Предпочитани"
+
+msgid "Add to Favorites"
+msgstr "Добавяне в Предпочитани"
+
+msgid "On All Activities"
+msgstr "На всички дейности"
+
+msgid "On the Current Activity"
+msgstr "На текущата дейност"
+
+msgid "Show in Favorites"
+msgstr "Показване в Предпочитани"

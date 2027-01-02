@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kickofftabs 1.2.0\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "General"
+msgstr "Γενικά"
+
+msgid "General:"
+msgstr "Γενικά:"
+
+msgid "Edit Applications…"
+msgstr "Επεξεργασία εφαρμογών…"
+
+msgid "Favorites"
+msgstr "Αγαπημένα"
+
+msgid "Applications"
+msgstr "Εφαρμογές"
+
+msgid "Computer"
+msgstr "Υπολογιστής"
+
+msgid "History"
+msgstr "Ιστορικό"
+
+msgid "Often Used"
+msgstr "Συχνή χρήση"
+
+msgid "Leave"
+msgstr "Έξοδος"
+
+msgid "Search…"
+msgstr "Αναζήτηση…"
+
+msgid "Open user settings"
+msgstr "Άνοιγμα ρυθμίσεων χρήστη"
+
+msgid "All Applications"
+msgstr "Όλες οι εφαρμογές"
+
+msgid "Applications updated."
+msgstr "Οι εφαρμογές ενημερώθηκαν."
+
+msgid "Icon:"
+msgstr "Εικονίδιο:"
+
+msgid "Change icon"
+msgstr "Αλλαγή εικονιδίου"
+
+msgid "Choose…"
+msgstr "Επιλογή…"
+
+msgid "Clear Icon"
+msgstr "Καθαρισμός εικονιδίου"
+
+msgid "Switch tabs on hover"
+msgstr "Εναλλαγή καρτελών με πέρασμα του ποντικιού"
+
+msgid "Show applications by name"
+msgstr "Εμφάνιση εφαρμογών με βάση το όνομα"
+
+msgid "Expand search to bookmarks, files and other results"
+msgstr "Επέκταση της αναζήτησης σε σελιδοδείκτες, αρχεία και άλλα αποτελέσματα"
+
+msgid "Sort alphabetically"
+msgstr "Αλφαβητική ταξινόμηση"
+
+msgid "Configure Search Plugins…"
+msgstr "Ρύθμιση πρόσθετων αναζήτησης…"
+
+msgid "Drag tabs between the boxes to show/hide them, or reorder the visible tabs by dragging."
+msgstr "Σύρετε καρτέλες ανάμεσα στα πλαίσια για να τις εμφανίσετε ή να τις αποκρύψετε, ή αλλάξτε τη σειρά των ορατών καρτελών σύροντάς τες."
+
+msgid "Active Tabs"
+msgstr "Ενεργές καρτέλες"
+
+msgid "Inactive Tabs"
+msgstr "Ανενεργές καρτέλες"
+
+msgid "Remove from Favorites"
+msgstr "Αφαίρεση από τα αγαπημένα"
+
+msgid "Add to Favorites"
+msgstr "Προσθήκη στα αγαπημένα"
+
+msgid "On All Activities"
+msgstr "Σε όλες τις δραστηριότητες"
+
+msgid "On the Current Activity"
+msgstr "Στην τρέχουσα δραστηριότητα"
+
+msgid "Show in Favorites"
+msgstr "Εμφάνιση στα αγαπημένα"
